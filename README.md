@@ -1,5 +1,7 @@
 # Heroes — Financial Intelligence Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard keuangan responsif dengan data contoh. Bisa dijalankan tanpa akun, server backend, atau API key.
 
 **[Buka demo di GitHub Pages](https://laluarifta.github.io/heroes_financial_intelligence_dashboard-/)**
